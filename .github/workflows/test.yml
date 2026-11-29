@@ -1,0 +1,18 @@
+name: Test
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    uses: intisy/workflows/.github/workflows/test.yml@main
+    with:
+      toolchains: none
+
+  promote:
+    needs: test
+    uses: intisy/workflows/.github/workflows/promote.yml@main
+    permissions:
+      contents: write
