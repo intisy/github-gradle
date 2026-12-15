@@ -1,2 +1,3 @@
 kind: gradle-plugin
-description: GitHub Gradle implements a way to get dependencies from a GitHub asset, so you don't need services like jitpack anymore
+layout: 2
+description: Resolves Gradle dependencies straight from GitHub releases, without a service like JitPack.
