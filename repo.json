@@ -1,0 +1,15 @@
+{
+  "format": 4,
+  "name": "github-gradle",
+  "description": "GitHub Gradle is a free alternative to Jitpack, it allows you to resolve dependencies directly from a GitHub asset",
+  "topics": [
+    "github",
+    "github-assets",
+    "gradle",
+    "gradle-java",
+    "gradle-plugin",
+    "java",
+    "java-8",
+    "jitpack"
+  ]
+}
