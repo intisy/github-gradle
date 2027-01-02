@@ -1,0 +1,42 @@
+{
+  "jobs": {
+    "change": {
+      "on": {
+        "push": [
+          "any"
+        ],
+        "pull": true,
+        "manual": true
+      },
+      "does": "check"
+    },
+    "test": {
+      "on": {
+        "push": [
+          "any"
+        ],
+        "pull": true,
+        "manual": true
+      },
+      "needs": [
+        "change"
+      ],
+      "systems": [
+        "linux-x64"
+      ],
+      "minutes": 45,
+      "tools": {
+        "jdk": "17.0.21.1+2"
+      },
+      "run": [
+        [
+          "sh",
+          "gradlew",
+          "build",
+          "--no-daemon",
+          "--stacktrace"
+        ]
+      ]
+    }
+  }
+}

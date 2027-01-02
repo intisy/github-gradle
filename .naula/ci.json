@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "naula": "776f7425222f552c2ffe655264897df779afb941",
+  "shared": {
+    "readme": {
+      "id": "git:66ee60af47df55119f00b9c1179a15c424cda79a",
+      "at": [
+        {
+          "url": "https://github.com/intisy/workflows.git",
+          "number": "github:845030083"
+        }
+      ],
+      "commit": "6fbc6061399ac70a87f6a2bbf554bc8e15f312a9",
+      "path": "shared/readme.json"
+    }
+  }
+}
