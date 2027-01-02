@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "from": "19f8bfdd1d0d05ddc62f8bcbe951033f42877d465e1f27963e8941fb46d883b0",
+  "jobs": {
+    "readme": {
+      "run": [
+        ["node",{"source":".github/actions/generate-readme/generate-readme.ts"},"--offline","--repository","intisy/github-gradle","--output","README.md"]
+      ],
+      "writes": [
+        "README.md"
+      ],
+      "minutes": 10,
+      "tools": {
+        "node": "24.23.0"
+      }
+    }
+  }
+}
